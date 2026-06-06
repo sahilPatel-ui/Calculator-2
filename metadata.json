@@ -1,0 +1,6 @@
+{
+  "name": "Advanced Calculator",
+  "description": "An advanced scientific calculator featuring real-time unit and currency conversions, a historical log database, and an AI-powered mathematical solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
